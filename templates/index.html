@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <form action="/" method="post">
+        <input type="text" name="sepal_length" autofocus autocomplete="off" placeholder="Sepal Length">
+        <input type="text" name="sepal_width" autocomplete="off" placeholder="Sepal Width">
+        <input type="text" name="petal_length" autocomplete="off" placeholder="Petal Length">
+        <input type="text" name="petal_width" autocomplete="off" placeholder="Petal Width">
+        <button type="submit">Predict</button>
+    </form>
+{% endblock %}
