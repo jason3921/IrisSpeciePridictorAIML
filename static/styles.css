@@ -1,0 +1,49 @@
+.IF {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    margin-left: 250px;
+    margin-top: 100px;
+}
+
+.bar {
+    height: 40px;
+    border-radius:10px;
+}
+
+.button {
+    background-color:aqua;
+    color: red;
+    border: none;
+    width: 100px;
+    height: 20px;
+    margin-left: 100px;
+}
+
+h1 {
+    text-align: center;
+    background-color:aqua;
+    color: white;
+    height: 100px;
+    margin-top: 0px;
+    padding: 10px;
+    font-size: 80px;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+.subdiv {
+    width: 300px;
+    background-color:burlywood;
+    border: solid;
+    border-color: brown;
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    justify-content: left;
+}
