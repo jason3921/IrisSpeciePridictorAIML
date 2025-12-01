@@ -1,11 +1,28 @@
 {% extends "layout.html" %}
 
 {% block body %}
-    <form action="/" method="post">
-        <input type="text" name="sepal_length" autofocus autocomplete="off" placeholder="Sepal Length">
-        <input type="text" name="sepal_width" autocomplete="off" placeholder="Sepal Width">
-        <input type="text" name="petal_length" autocomplete="off" placeholder="Petal Length">
-        <input type="text" name="petal_width" autocomplete="off" placeholder="Petal Width">
-        <button type="submit">Predict</button>
+<h1>Iris Specie Predictor</h1>
+<div class="container">
+
+ <div class="subdiv">
+            <p>
+                This web application is a simple specie predictor built solely for learning purposes.
+                It uses a simple data set named load_iris present in 'sklearnn.datasets' module of the 'sckilt-learn' library.
+                The machine learning algorithm used is a 'DescisonTreeClassifier' available in the module 'sklearn.tree'.
+            </p>
+            <p>
+                A descison tree is an algorithm that asks simple yes or no questions such as 'is the sepal length greater than 2.5 cm?',
+                'is petal length less than 2cm?', etcetra.
+            </p>
+        </div>
+
+    <form action="/" method="post" class="IF">
+        <input type="text" name="sepal_length" autofocus autocomplete="off" placeholder="Sepal Length" class="bar">
+        <input type="text" name="sepal_width" autocomplete="off" placeholder="Sepal Width" class="bar">
+        <input type="text" name="petal_length" autocomplete="off" placeholder="Petal Length" class="bar">
+        <input type="text" name="petal_width" autocomplete="off" placeholder="Petal Width" class="bar">
+        <button type="submit" class="button">Predict</button>
     </form>
+       
+</div>
 {% endblock %}
